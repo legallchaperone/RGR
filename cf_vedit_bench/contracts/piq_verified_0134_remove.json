@@ -1,0 +1,33 @@
+{
+  "effects": [
+    {
+      "description": "The crumpled paper ball rests directly on the table surface, at table height rather than held up inside a bowl.",
+      "id": "paper_rests_on_table",
+      "kind": "physical"
+    },
+    {
+      "description": "The crumpled paper ball is not darkened or weighed down by liquid.",
+      "id": "paper_is_not_soaked",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "crumpled paper ball",
+      "id": "preserve_crumpled_paper_ball"
+    },
+    {
+      "description": "orange-black grabber",
+      "id": "preserve_orange_black_grabber"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0134_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A crumpled paper ball sits soaking in a glass bowl of brown liquid on a wooden table, beneath an orange-black grabber.",
+  "target_ref": "glass bowl of liquid"
+}

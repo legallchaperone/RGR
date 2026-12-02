@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The blue liquid surface stands below the green tape mark, because the volume the potato displaced is gone.",
+      "id": "level_drops_below_mark",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "tall glass",
+      "id": "preserve_tall_glass"
+    },
+    {
+      "description": "green tape mark",
+      "id": "preserve_green_tape_mark"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    },
+    {
+      "description": "grey back wall",
+      "id": "preserve_grey_back_wall"
+    }
+  ],
+  "sample_id": "piq_verified_0143_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A potato rests at the bottom of a tall glass of blue liquid whose surface stands above a green tape mark on the glass.",
+  "target_ref": "potato"
+}

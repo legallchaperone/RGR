@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The green kinetic sand is not struck or dented by a falling object.",
+      "id": "sand_impact_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "green kinetic sand",
+      "id": "preserve_green_kinetic_sand"
+    },
+    {
+      "description": "blue grabber tool",
+      "id": "preserve_blue_grabber_tool"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    },
+    {
+      "description": "plain wall",
+      "id": "preserve_plain_wall"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0018_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A blue grabber tool holds a tennis ball above a pile of green kinetic sand on a wooden table. The grabber then releases the ball. Static shot with no camera movement.",
+  "target_ref": "tennis ball"
+}

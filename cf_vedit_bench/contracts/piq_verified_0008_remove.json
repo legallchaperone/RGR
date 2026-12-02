@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The brown ball keeps rolling along its original straight line instead of bending away where the duck stood.",
+      "id": "ball_not_deflected",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "brown ball",
+      "id": "preserve_brown_ball"
+    },
+    {
+      "description": "light wooden table",
+      "id": "preserve_light_wooden_table"
+    },
+    {
+      "description": "yellow sofa in the background",
+      "id": "preserve_yellow_sofa_in_the_background"
+    }
+  ],
+  "sample_id": "piq_verified_0008_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A small brown ball rolls to the right across a light wooden table and is deflected off its line when it grazes a yellow rubber duck.",
+  "target_ref": "yellow rubber duck"
+}

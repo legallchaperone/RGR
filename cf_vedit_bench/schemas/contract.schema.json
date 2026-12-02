@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cf_vedit_bench/contract.schema.json",
+  "title": "CF-VEdit atomic counterfactual contract",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "sample_id",
+    "operation",
+    "target_ref",
+    "effects",
+    "preserve_items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "enum": ["cf_vedit.contract.v1.0"]
+    },
+    "sample_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "operation": {
+      "enum": ["remove"]
+    },
+    "target_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "kind": {
+            "enum": ["visible", "physical"]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "preserve_items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "source_description": {
+      "type": "string"
+    }
+  }
+}

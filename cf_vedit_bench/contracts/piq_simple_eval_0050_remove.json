@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The first domino and both domino rows remain upright because no impact starts the chain.",
+      "id": "domino_chain_not_started",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "two domino rows",
+      "id": "preserve_two_domino_rows"
+    },
+    {
+      "description": "rotating platform",
+      "id": "preserve_rotating_platform"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    },
+    {
+      "description": "camera framing",
+      "id": "preserve_camera_framing"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0050_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "Two rows of alternating black and white dominoes are set up on a wooden table with a gap between the two rows. A wooden stick attached to a rotating platform rotates clockwise and knocks the first domino in the first row. Static shot with no camera movement.",
+  "target_ref": "rotating wooden stick"
+}

@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The black balloon remains uninflated instead of expanding while the pump runs.",
+      "id": "balloon_remains_uninflated",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "black balloon",
+      "id": "preserve_black_balloon"
+    },
+    {
+      "description": "table",
+      "id": "preserve_table"
+    },
+    {
+      "description": "plain wall",
+      "id": "preserve_plain_wall"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0038_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A black balloon is attached to a fixed electric air pump hose on a table with a plain wall in the background. Air is being pumped in the balloon. Static shot with no camera movement.",
+  "target_ref": "air-pump hose"
+}

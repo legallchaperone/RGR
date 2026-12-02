@@ -1,0 +1,919 @@
+{
+  "benchmark_version": "physedit.kubric_paired.v1",
+  "protocol": {
+    "dilate_radius": 8,
+    "epsilon": 1e-06,
+    "fps": 12,
+    "height": 480,
+    "min_consequence_frac": 0.004,
+    "num_frames": 21,
+    "width": 832
+  },
+  "samples": [
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00090/mask__support_block.mp4",
+          "sha256": "52066ad1b0b5d78f3596bb5f0e442b7682a3d16e2fad5495098f8870b1217ae4",
+          "size": 5185
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00090/rgb_removed__support_block.mp4",
+          "sha256": "1335b24e48f81e0f634aedf9125cc9fe39a7b6fc08c9ba934f8022955d048cf6",
+          "size": 24146
+        },
+        "source": {
+          "path": "kubric_cf_v2_00090/rgb_full.mp4",
+          "sha256": "18058ddf811bbe4146dcfb35c74865608848b84152b7222903ae5c62573ce38b",
+          "size": 21580
+        }
+      },
+      "consequence_frac": 0.0062759939713064716,
+      "consequence_pixels": 52634,
+      "instruction": "Remove the green support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00090",
+      "scene_group": "kubric_cf_v2_00090",
+      "target_ref": "green support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00091/mask__blocking_barrier.mp4",
+          "sha256": "3eb38fb37f0755cc4d1a008fdd796dcfe0ed509bd554191f9224eda5922f2acf",
+          "size": 7493
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00091/rgb_removed__blocking_barrier.mp4",
+          "sha256": "f0feaac181bf311fe7fe34e8cf938d0e0bc803096b7db3e24af616ecff94d1d6",
+          "size": 24407
+        },
+        "source": {
+          "path": "kubric_cf_v2_00091/rgb_full.mp4",
+          "sha256": "519348d7938642fbd137980ad508f6dcae19ca9a6045cce7efc94ba48d41faf9",
+          "size": 20921
+        }
+      },
+      "consequence_frac": 0.006688916552197802,
+      "consequence_pixels": 56097,
+      "instruction": "Remove the purple vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00091",
+      "scene_group": "kubric_cf_v2_00091",
+      "target_ref": "purple vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00092/mask__collision_ball.mp4",
+          "sha256": "2d9dfce8be4b4fc94eb0969032c6ca66b9dfa2dfba4b10bff0896be0501fab54",
+          "size": 16287
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00092/rgb_removed__collision_ball.mp4",
+          "sha256": "a9df28c48d0af08f0adbbc1071d687a6de0e5e23881092f1e12726aae7aeec46",
+          "size": 19563
+        },
+        "source": {
+          "path": "kubric_cf_v2_00092/rgb_full.mp4",
+          "sha256": "4040caee5fce8a94f50354e6064381e970d15518ee6e0418ef00474eca3739bb",
+          "size": 26678
+        }
+      },
+      "consequence_frac": 0.014237065018315018,
+      "consequence_pixels": 119400,
+      "instruction": "Remove the red moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00092",
+      "scene_group": "kubric_cf_v2_00092",
+      "target_ref": "red moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00095/mask__hit_block.mp4",
+          "sha256": "3b03b8221347dda4debd3383188682ee7d72c85a5e0f393ec5925b879016c60b",
+          "size": 14769
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00095/rgb_removed__hit_block.mp4",
+          "sha256": "a9bbd5512a8718d7c55eea62088a7b92f48a245e3f702f6acf36964026bb621c",
+          "size": 27753
+        },
+        "source": {
+          "path": "kubric_cf_v2_00095/rgb_full.mp4",
+          "sha256": "6adf7c3abbeeba0007a01945eb22a4bc05191a06d85cdc30b0e3b5706aa14af4",
+          "size": 29583
+        }
+      },
+      "consequence_frac": 0.02458099626068376,
+      "consequence_pixels": 206150,
+      "instruction": "Remove the red block.",
+      "removal": "hit_block",
+      "sample_id": "kubric_collision_trigger_00095",
+      "scene_group": "kubric_cf_v2_00095",
+      "target_ref": "red block",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00097/mask__blocking_barrier.mp4",
+          "sha256": "5afd380aff0ecb437239c9eb4f18a5462bde97113afee1924bd8c0aa421c35a8",
+          "size": 8271
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00097/rgb_removed__blocking_barrier.mp4",
+          "sha256": "19c68ff92baf4d78a8f5374cf8eec1fee9e8bda3b537b96dda8e161c0ded5fb0",
+          "size": 24909
+        },
+        "source": {
+          "path": "kubric_cf_v2_00097/rgb_full.mp4",
+          "sha256": "3bb927243f329865c6e7c63185eb604dcc1aabc053d0f0bf21af17decdce2e0f",
+          "size": 21063
+        }
+      },
+      "consequence_frac": 0.010569649534493285,
+      "consequence_pixels": 88643,
+      "instruction": "Remove the blue vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00097",
+      "scene_group": "kubric_cf_v2_00097",
+      "target_ref": "blue vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00098/mask__collision_ball.mp4",
+          "sha256": "2bb375de4f7bd3f05718a38142e2783f306cfca65f787ac63ff1c8ca96394c76",
+          "size": 15893
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00098/rgb_removed__collision_ball.mp4",
+          "sha256": "c4a5b2c59e41cd245487def15265a2d9767527bbfb6a5befdaf5a1927eecf839",
+          "size": 19635
+        },
+        "source": {
+          "path": "kubric_cf_v2_00098/rgb_full.mp4",
+          "sha256": "01fe1082b03e0cd833a432518e0a591aba0adb026d89ee31339a1235afee0a09",
+          "size": 26614
+        }
+      },
+      "consequence_frac": 0.01268780048076923,
+      "consequence_pixels": 106407,
+      "instruction": "Remove the blue moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00098",
+      "scene_group": "kubric_cf_v2_00098",
+      "target_ref": "blue moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00099/mask__support_block.mp4",
+          "sha256": "f1ca4b51ff3993b59a3b4360f2450c2e11e1d16de767c42e9d839bc95b509896",
+          "size": 5393
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00099/rgb_removed__support_block.mp4",
+          "sha256": "8fa35d62e9b1f2edfde809206c20752bab97828d3b2fda60e93bead0ae093eec",
+          "size": 23816
+        },
+        "source": {
+          "path": "kubric_cf_v2_00099/rgb_full.mp4",
+          "sha256": "03e3ef6e4e8e8696e3b20fbfdd3842f4f62baba732bc37d2e20b08711d124b19",
+          "size": 22671
+        }
+      },
+      "consequence_frac": 0.006645513774420024,
+      "consequence_pixels": 55733,
+      "instruction": "Remove the green support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00099",
+      "scene_group": "kubric_cf_v2_00099",
+      "target_ref": "green support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00100/mask__blocking_barrier.mp4",
+          "sha256": "81bb49244fe93b9e4d6d774aec539e51f1edddaa6301f9b496ffce503fccda57",
+          "size": 6781
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00100/rgb_removed__blocking_barrier.mp4",
+          "sha256": "613da737085e84e4502fcb60959fd4ac213727b27aa7afa13c9059ff568b23e6",
+          "size": 24445
+        },
+        "source": {
+          "path": "kubric_cf_v2_00100/rgb_full.mp4",
+          "sha256": "197bedb9e97f79e430424f36a6ad5e1ea7df9aa6d599958ce19aeda180aced71",
+          "size": 20745
+        }
+      },
+      "consequence_frac": 0.007623030181623931,
+      "consequence_pixels": 63931,
+      "instruction": "Remove the blue vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00100",
+      "scene_group": "kubric_cf_v2_00100",
+      "target_ref": "blue vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00103/mask__blocking_barrier.mp4",
+          "sha256": "32dd8388691c847440e071febb1a6173f9ce78211ef2cc0194acc2ddf0470eef",
+          "size": 7705
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00103/rgb_removed__blocking_barrier.mp4",
+          "sha256": "d0b290cee9e14c1907f20f9dc4ef90847f37856c292f1a3a153024a3e4c1bd65",
+          "size": 24207
+        },
+        "source": {
+          "path": "kubric_cf_v2_00103/rgb_full.mp4",
+          "sha256": "58373db817d7159265f491b233573b68288f28c5b7b8e42937aee5e785f86935",
+          "size": 20435
+        }
+      },
+      "consequence_frac": 0.0062294909951159955,
+      "consequence_pixels": 52244,
+      "instruction": "Remove the yellow vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00103",
+      "scene_group": "kubric_cf_v2_00103",
+      "target_ref": "yellow vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00104/mask__collision_ball.mp4",
+          "sha256": "f72f553bf800ad4962a9c4f74a403697d8a19a7ad107c49d8c0fff3f64fcda77",
+          "size": 14255
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00104/rgb_removed__collision_ball.mp4",
+          "sha256": "c6cc9620c23648c3c00ed108d257b08197d930d37dc9185a4d8a97df506873eb",
+          "size": 19763
+        },
+        "source": {
+          "path": "kubric_cf_v2_00104/rgb_full.mp4",
+          "sha256": "4992b386b45db5f68ec2cdeb4b52d05cfe555ac6ba9ea0a92120685542c61890",
+          "size": 26056
+        }
+      },
+      "consequence_frac": 0.007891674297924298,
+      "consequence_pixels": 66184,
+      "instruction": "Remove the blue moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00104",
+      "scene_group": "kubric_cf_v2_00104",
+      "target_ref": "blue moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00108/mask__support_block.mp4",
+          "sha256": "7d6fb0b4cdc06de519764d3da75fd25033830b2eed53dbbd518dfeb0cbb8193b",
+          "size": 5435
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00108/rgb_removed__support_block.mp4",
+          "sha256": "c07e71cd98c4c7527479d7eab9435b2446e1226a0f38b4aa1251bed99c162666",
+          "size": 23953
+        },
+        "source": {
+          "path": "kubric_cf_v2_00108/rgb_full.mp4",
+          "sha256": "e5ce1882ded4cf5657fa0d0ba9671a23d987a0c171bf82c8361d1e53961a053f",
+          "size": 21848
+        }
+      },
+      "consequence_frac": 0.006561212225274725,
+      "consequence_pixels": 55026,
+      "instruction": "Remove the green support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00108",
+      "scene_group": "kubric_cf_v2_00108",
+      "target_ref": "green support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00109/mask__blocking_barrier.mp4",
+          "sha256": "b83da04e432b8efba81b22ec0f05b9e6f55b2f5873ea17d9f573260ad295c6ce",
+          "size": 7377
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00109/rgb_removed__blocking_barrier.mp4",
+          "sha256": "e73b9e3dc8ddf64a56ec16f6d093a3a566740eac627dbeeb5e073085ab0bb4f8",
+          "size": 25005
+        },
+        "source": {
+          "path": "kubric_cf_v2_00109/rgb_full.mp4",
+          "sha256": "d5b830e9b7042d6080d12b69e85c1c195a785ea33b91c506cfdb895b810e0e57",
+          "size": 20883
+        }
+      },
+      "consequence_frac": 0.008969231723137972,
+      "consequence_pixels": 75221,
+      "instruction": "Remove the orange vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00109",
+      "scene_group": "kubric_cf_v2_00109",
+      "target_ref": "orange vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00110/mask__collision_ball.mp4",
+          "sha256": "cb510751c81dc32e69f4c3a6ea52922769728cc6088df7017f7d92856b92b9e2",
+          "size": 10655
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00110/rgb_removed__collision_ball.mp4",
+          "sha256": "d8664e0aa3068da23365936c9c5ff99e566cd50d596ea40e43711bd56467767d",
+          "size": 19350
+        },
+        "source": {
+          "path": "kubric_cf_v2_00110/rgb_full.mp4",
+          "sha256": "ca936ba5d4b066dc611d5766689f2785e27e87b3dfaf20a9fdd2302281cc57a8",
+          "size": 28002
+        }
+      },
+      "consequence_frac": 0.021226223862942612,
+      "consequence_pixels": 178015,
+      "instruction": "Remove the red moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00110",
+      "scene_group": "kubric_cf_v2_00110",
+      "target_ref": "red moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00113/mask__collision_ball.mp4",
+          "sha256": "8e91d2ef89fdb9d04dc3933bc09c5b7b43da0dc7c821411a7bf3c756c46d45be",
+          "size": 10439
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00113/rgb_removed__collision_ball.mp4",
+          "sha256": "c6b17815f1fc889a0835f8890428508ce2eb1c72af1073094278604f5173f30c",
+          "size": 19738
+        },
+        "source": {
+          "path": "kubric_cf_v2_00113/rgb_full.mp4",
+          "sha256": "d4344da89b44bf0b204adbcf0bef1e910f07762ddd37eba01c665788246b039a",
+          "size": 26690
+        }
+      },
+      "consequence_frac": 0.021511919070512822,
+      "consequence_pixels": 180411,
+      "instruction": "Remove the green moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00113",
+      "scene_group": "kubric_cf_v2_00113",
+      "target_ref": "green moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00114/mask__support_block.mp4",
+          "sha256": "a7a2da454dfe5ed3907186ffaf23b13610801649d065a9ff4d0d969114482670",
+          "size": 5389
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00114/rgb_removed__support_block.mp4",
+          "sha256": "2099e93119770baf7223bc2caec663403fe1cc6c0bc720867de2bee5b97a03e4",
+          "size": 23445
+        },
+        "source": {
+          "path": "kubric_cf_v2_00114/rgb_full.mp4",
+          "sha256": "df158de54e29244ccb79c0fa7e0a7c0614aa8cfa78e49d2d78d82c98490a8e66",
+          "size": 22371
+        }
+      },
+      "consequence_frac": 0.006491934714590965,
+      "consequence_pixels": 54445,
+      "instruction": "Remove the yellow support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00114",
+      "scene_group": "kubric_cf_v2_00114",
+      "target_ref": "yellow support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00115/mask__blocking_barrier.mp4",
+          "sha256": "3c658253caa3cee19a20043c97a285df84bbff313c121dccc7eff2d9ac21de81",
+          "size": 8876
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00115/rgb_removed__blocking_barrier.mp4",
+          "sha256": "966d4e819c5b963bbd879b237d827950acce2347b31ab2669a4b731b6e5aab5e",
+          "size": 27226
+        },
+        "source": {
+          "path": "kubric_cf_v2_00115/rgb_full.mp4",
+          "sha256": "90d3caf70b4ea7756d05ba279c77f767c7a550f8037270e0137b9db763a303ca",
+          "size": 20568
+        }
+      },
+      "consequence_frac": 0.016945565285409036,
+      "consequence_pixels": 142115,
+      "instruction": "Remove the blue vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00115",
+      "scene_group": "kubric_cf_v2_00115",
+      "target_ref": "blue vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00119/mask__collision_ball.mp4",
+          "sha256": "1fe56054e17dcadec2932e700b1eeba680fd44483525597ace88f32f819d9526",
+          "size": 9073
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00119/rgb_removed__collision_ball.mp4",
+          "sha256": "7b7d30704230bdd29bc5700efd09ac36f01499a636f54afc1bd0135a52675562",
+          "size": 19425
+        },
+        "source": {
+          "path": "kubric_cf_v2_00119/rgb_full.mp4",
+          "sha256": "8d72c699d85a03f9aa02190861962b1e38aa3f4860f9cf15db2f06d9ab43d4b0",
+          "size": 26038
+        }
+      },
+      "consequence_frac": 0.01568998492826618,
+      "consequence_pixels": 131585,
+      "instruction": "Remove the blue moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00119",
+      "scene_group": "kubric_cf_v2_00119",
+      "target_ref": "blue moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00120/mask__support_block.mp4",
+          "sha256": "755f38be34c915ad03ff95efed7dab077416720484b5cead11f36246c458329a",
+          "size": 6496
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00120/rgb_removed__support_block.mp4",
+          "sha256": "ebdf3ff575e65a6fdd7f11d1f9a9a792af1160dcb7bba502ba3c1b05bc240bc7",
+          "size": 23304
+        },
+        "source": {
+          "path": "kubric_cf_v2_00120/rgb_full.mp4",
+          "sha256": "1ff547431700cb26b7595d371078f617174942a0785ff3226945d16855f33490",
+          "size": 21993
+        }
+      },
+      "consequence_frac": 0.006856446504884005,
+      "consequence_pixels": 57502,
+      "instruction": "Remove the red support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00120",
+      "scene_group": "kubric_cf_v2_00120",
+      "target_ref": "red support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00121/mask__blocking_barrier.mp4",
+          "sha256": "8bacc82592f5579679af790e546bcd4b07b34fc02a10f53073eb95e19a9568dd",
+          "size": 7114
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00121/rgb_removed__blocking_barrier.mp4",
+          "sha256": "9ba5b2123a3f3c4c82f9d679cfd32455af455120484784f2ea3c52ffe4b5227c",
+          "size": 23812
+        },
+        "source": {
+          "path": "kubric_cf_v2_00121/rgb_full.mp4",
+          "sha256": "8c9311cb8825e6e58361dedde0cda301ec251f77ecd171604ff32634395fccff",
+          "size": 20881
+        }
+      },
+      "consequence_frac": 0.006296145260989011,
+      "consequence_pixels": 52803,
+      "instruction": "Remove the red vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00121",
+      "scene_group": "kubric_cf_v2_00121",
+      "target_ref": "red vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00122/mask__hit_block.mp4",
+          "sha256": "645192e2a5746ac0fbfeeac4f8ed0e25325c97bb2ab25f40ed4524f00b82e961",
+          "size": 11243
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00122/rgb_removed__hit_block.mp4",
+          "sha256": "178f7ab81b0d712cc24cda3db3c97fc755612873af0e75447f752b6d7fa0f553",
+          "size": 25060
+        },
+        "source": {
+          "path": "kubric_cf_v2_00122/rgb_full.mp4",
+          "sha256": "f61c7f5289cff336d64a1b00980905cbf43db962ae596a66841b8d8127bccf47",
+          "size": 25603
+        }
+      },
+      "consequence_frac": 0.009487918765262515,
+      "consequence_pixels": 79571,
+      "instruction": "Remove the green block.",
+      "removal": "hit_block",
+      "sample_id": "kubric_collision_trigger_00122",
+      "scene_group": "kubric_cf_v2_00122",
+      "target_ref": "green block",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00123/mask__support_block.mp4",
+          "sha256": "de10016414fb2c3e04d944f7fc5c9d7ab195eeed7d87e19fdac4b95de03c4605",
+          "size": 5893
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00123/rgb_removed__support_block.mp4",
+          "sha256": "1c9221cef67d719928dec79e360de52de7c2c920499531fefaa4e6ea081a6c5e",
+          "size": 23345
+        },
+        "source": {
+          "path": "kubric_cf_v2_00123/rgb_full.mp4",
+          "sha256": "ad51d7ff0265b4ac43d61341f1e948d9b4e6f10c2df23b139e92108b29e0b540",
+          "size": 22059
+        }
+      },
+      "consequence_frac": 0.006104886866605617,
+      "consequence_pixels": 51199,
+      "instruction": "Remove the red support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00123",
+      "scene_group": "kubric_cf_v2_00123",
+      "target_ref": "red support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00124/mask__blocking_barrier.mp4",
+          "sha256": "4721a9a23d348739f1f04551d469238aa59f07f41a925e260940cf15c7463c4d",
+          "size": 8330
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00124/rgb_removed__blocking_barrier.mp4",
+          "sha256": "cacf8197847a5c6b1108d0e34856fee6206150468489ec71adcd8beedaff4da0",
+          "size": 24777
+        },
+        "source": {
+          "path": "kubric_cf_v2_00124/rgb_full.mp4",
+          "sha256": "6d48516543ecca5ccc8a70fec43f2ee6ac5375aa414c228777ed7d7ceb3d0fc9",
+          "size": 20462
+        }
+      },
+      "consequence_frac": 0.011703368246336996,
+      "consequence_pixels": 98151,
+      "instruction": "Remove the orange vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00124",
+      "scene_group": "kubric_cf_v2_00124",
+      "target_ref": "orange vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00125/mask__collision_ball.mp4",
+          "sha256": "40cfbcaa68fb444705c08b61954ed9c6344045e38679367de240785bd08b8d3e",
+          "size": 10454
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00125/rgb_removed__collision_ball.mp4",
+          "sha256": "fbd680b2aafde43413c527ae49bb561a40f188c26799b8f6288c0f11932cc3d3",
+          "size": 19948
+        },
+        "source": {
+          "path": "kubric_cf_v2_00125/rgb_full.mp4",
+          "sha256": "8acc84edda2c0c18fac29578cd633fd6166d503d7e0d92c2e204d4e7ee3fc0c6",
+          "size": 25409
+        }
+      },
+      "consequence_frac": 0.01400443089896215,
+      "consequence_pixels": 117449,
+      "instruction": "Remove the red moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00125",
+      "scene_group": "kubric_cf_v2_00125",
+      "target_ref": "red moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00127/mask__blocking_barrier.mp4",
+          "sha256": "7694dbfba5502bfef537b49a60dcda8c13c4426a3113470e53b286bfb08dd0b7",
+          "size": 8602
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00127/rgb_removed__blocking_barrier.mp4",
+          "sha256": "426d79253f8385fcefc983d11d8f1b2201454eac26d3d5b0b9763de562f683f8",
+          "size": 25324
+        },
+        "source": {
+          "path": "kubric_cf_v2_00127/rgb_full.mp4",
+          "sha256": "3611991463275578cf620fc694cad09d9bbe9a461babfaddfbbf1583e9b0dd76",
+          "size": 20641
+        }
+      },
+      "consequence_frac": 0.013226161858974359,
+      "consequence_pixels": 110922,
+      "instruction": "Remove the blue vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00127",
+      "scene_group": "kubric_cf_v2_00127",
+      "target_ref": "blue vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00128/mask__collision_ball.mp4",
+          "sha256": "503e85fb0c0ea1cd6f49a0713b33d0dc330a184ea29808f5d225cc059cc39e4d",
+          "size": 10750
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00128/rgb_removed__collision_ball.mp4",
+          "sha256": "bf98e54311db9afef521c355d9e9625888cda6854490ffd7a24825271763a9fc",
+          "size": 19499
+        },
+        "source": {
+          "path": "kubric_cf_v2_00128/rgb_full.mp4",
+          "sha256": "4f5374ca10e2c3c60e4079c5be81e5b62b561b940162836dedc7d63ec6963f67",
+          "size": 26146
+        }
+      },
+      "consequence_frac": 0.021798806662087913,
+      "consequence_pixels": 182817,
+      "instruction": "Remove the green moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00128",
+      "scene_group": "kubric_cf_v2_00128",
+      "target_ref": "green moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00130/mask__blocking_barrier.mp4",
+          "sha256": "47c7594c6021afd2f22c64f0d8927748d71ba185b3ac6b856ee1c069a353f2fd",
+          "size": 7827
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00130/rgb_removed__blocking_barrier.mp4",
+          "sha256": "de21a2b627699d55e074b09bce73f17c258c3638255312880b670f8e4f6b649f",
+          "size": 24324
+        },
+        "source": {
+          "path": "kubric_cf_v2_00130/rgb_full.mp4",
+          "sha256": "4c4feef2a8adc169f2389ef698f2705376f3a37c2c45a5bd01f7c09dc873a184",
+          "size": 20491
+        }
+      },
+      "consequence_frac": 0.010627599397130648,
+      "consequence_pixels": 89129,
+      "instruction": "Remove the yellow vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00130",
+      "scene_group": "kubric_cf_v2_00130",
+      "target_ref": "yellow vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00131/mask__collision_ball.mp4",
+          "sha256": "d70fe5e6a9177c5afd987fdc2e001d18a132396cc46ad1ee76c1f1b371e4f80a",
+          "size": 10925
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00131/rgb_removed__collision_ball.mp4",
+          "sha256": "33bb91943df35a4228b9fd8fdd7fd97cc683f77555a1e4aa1203371b95f3daba",
+          "size": 19374
+        },
+        "source": {
+          "path": "kubric_cf_v2_00131/rgb_full.mp4",
+          "sha256": "b3d2e1b38e9c67a8f82954f779a368625ca5259fd61fad63f0cca937b8844e83",
+          "size": 26678
+        }
+      },
+      "consequence_frac": 0.0188908205509768,
+      "consequence_pixels": 158429,
+      "instruction": "Remove the yellow moving ball.",
+      "removal": "collision_ball",
+      "sample_id": "kubric_collision_trigger_00131",
+      "scene_group": "kubric_cf_v2_00131",
+      "target_ref": "yellow moving ball",
+      "template": "collision_trigger"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00132/mask__support_block.mp4",
+          "sha256": "0f43843172566b1b4494f44af67301725f5b63542c44c15c68646d11c5dbf535",
+          "size": 5903
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00132/rgb_removed__support_block.mp4",
+          "sha256": "8169ce2524f448af2e7da92c19687235b3dee1bc1ab5bdf6a4c45fddd0cfc071",
+          "size": 22845
+        },
+        "source": {
+          "path": "kubric_cf_v2_00132/rgb_full.mp4",
+          "sha256": "af813337d9cdf34f6ca9470b7d326e866bb93fd9596f5fcda8a4faf7eb19f2aa",
+          "size": 21797
+        }
+      },
+      "consequence_frac": 0.005726901137057387,
+      "consequence_pixels": 48029,
+      "instruction": "Remove the orange support block.",
+      "removal": "support_block",
+      "sample_id": "kubric_support_contact_00132",
+      "scene_group": "kubric_cf_v2_00132",
+      "target_ref": "orange support block",
+      "template": "support_contact"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00133/mask__blocking_barrier.mp4",
+          "sha256": "dceb6dafb9d51c472e592ca986ff9db6252655c4bf36793fccefe0199554ad0a",
+          "size": 8241
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00133/rgb_removed__blocking_barrier.mp4",
+          "sha256": "91872f38abd577d70e42abf82a168ce011af96f88edc036d6497f67ade41142e",
+          "size": 23907
+        },
+        "source": {
+          "path": "kubric_cf_v2_00133/rgb_full.mp4",
+          "sha256": "839420073319b32714ae581a070c00f0493a70cccf1c0b8d45dc9e35d38707a1",
+          "size": 20874
+        }
+      },
+      "consequence_frac": 0.008679601648351649,
+      "consequence_pixels": 72792,
+      "instruction": "Remove the orange vertical barrier.",
+      "removal": "blocking_barrier",
+      "sample_id": "kubric_blocking_barrier_00133",
+      "scene_group": "kubric_cf_v2_00133",
+      "target_ref": "orange vertical barrier",
+      "template": "blocking_barrier"
+    },
+    {
+      "asset_split": "test",
+      "assets": {
+        "mask": {
+          "path": "kubric_cf_v2_00134/mask__hit_block.mp4",
+          "sha256": "c60ce80235ec74e27b4f2fbf52624bcc2f06f5d6453986b4d9206a1f352f589f",
+          "size": 25680
+        },
+        "reference": {
+          "path": "kubric_cf_v2_00134/rgb_removed__hit_block.mp4",
+          "sha256": "0f3639fa9245d33002761f5c4f2eeed863df67c50dc8f1d0c065ecc3de2e9af5",
+          "size": 26805
+        },
+        "source": {
+          "path": "kubric_cf_v2_00134/rgb_full.mp4",
+          "sha256": "a0a4b14e2589c16c871eb0dd5a3573da5e3fef07e6d0d01bbf952f8eb5693883",
+          "size": 27183
+        }
+      },
+      "consequence_frac": 0.007433321886446886,
+      "consequence_pixels": 62340,
+      "instruction": "Remove the purple block.",
+      "removal": "hit_block",
+      "sample_id": "kubric_collision_trigger_00134",
+      "scene_group": "kubric_cf_v2_00134",
+      "target_ref": "purple block",
+      "template": "collision_trigger"
+    }
+  ],
+  "schema_version": "physedit.kubric_manifest.v1",
+  "selection": {
+    "n_scenes_seen": 44,
+    "n_tasks": 30,
+    "one_task_per_scene": true,
+    "rejected": [
+      {
+        "reason": "no measurable consequence",
+        "scene": "kubric_cf_v2_00094"
+      },
+      {
+        "reason": "no measurable consequence",
+        "scene": "kubric_cf_v2_00101"
+      },
+      {
+        "reason": "no measurable consequence",
+        "scene": "kubric_cf_v2_00112"
+      },
+      {
+        "reason": "no measurable consequence",
+        "scene": "kubric_cf_v2_00118"
+      },
+      {
+        "reason": "no measurable consequence",
+        "scene": "kubric_cf_v2_00126"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00572",
+        "scene": "kubric_cf_v2_00117"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00559",
+        "scene": "kubric_cf_v2_00093"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00557",
+        "scene": "kubric_cf_v2_00106"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00485",
+        "scene": "kubric_cf_v2_00116"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00472",
+        "scene": "kubric_cf_v2_00102"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00472",
+        "scene": "kubric_cf_v2_00111"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00436",
+        "scene": "kubric_cf_v2_00096"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00421",
+        "scene": "kubric_cf_v2_00105"
+      },
+      {
+        "reason": "over target-tasks; consequence 0.00417",
+        "scene": "kubric_cf_v2_00129"
+      }
+    ],
+    "rule": "largest measurable consequence per scene"
+  }
+}

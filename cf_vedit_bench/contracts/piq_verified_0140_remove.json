@@ -1,0 +1,24 @@
+{
+  "effects": [
+    {
+      "description": "No flame or paper-generated smoke remains above the glass cutting board.",
+      "id": "flame_and_smoke_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "glass cutting board",
+      "id": "preserve_glass_cutting_board"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0140_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A folded piece of paper burns on a glass cutting board and emits white smoke.",
+  "target_ref": "burning folded paper"
+}

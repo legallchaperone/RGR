@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The yellow tennis ball continues without being deflected by a collision.",
+      "id": "yellow_ball_not_deflected",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "yellow tennis ball",
+      "id": "preserve_yellow_tennis_ball"
+    },
+    {
+      "description": "two black pipes",
+      "id": "preserve_two_black_pipes"
+    },
+    {
+      "description": "light wooden table",
+      "id": "preserve_light_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0032_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A blue and a yellow tennis ball roll out of opposite black pipes at the same speed and collide on a light wooden table.",
+  "target_ref": "blue tennis ball"
+}

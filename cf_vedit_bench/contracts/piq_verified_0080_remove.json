@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The mug-shaped shadow no longer appears on the wall.",
+      "id": "mug_shadow_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "blue block",
+      "id": "preserve_blue_block"
+    },
+    {
+      "description": "black rotating platform",
+      "id": "preserve_black_rotating_platform"
+    },
+    {
+      "description": "spotlight",
+      "id": "preserve_spotlight"
+    },
+    {
+      "description": "wall",
+      "id": "preserve_wall"
+    }
+  ],
+  "sample_id": "piq_verified_0080_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A yellow mug and blue block rotate clockwise on a black platform while a spotlight casts their shadows on the wall.",
+  "target_ref": "yellow mug"
+}

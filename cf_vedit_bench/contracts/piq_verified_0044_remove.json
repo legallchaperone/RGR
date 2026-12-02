@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The green paper does not tear into two pieces.",
+      "id": "paper_remains_intact",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "green paper",
+      "id": "preserve_green_paper"
+    },
+    {
+      "description": "left blue-black grabber",
+      "id": "preserve_left_blue_black_grabber"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0044_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "Two blue-black grabber tools pull a green sheet of paper from opposite sides until it tears.",
+  "target_ref": "right blue-black grabber"
+}

@@ -1,0 +1,41 @@
+{
+  "effects": [
+    {
+      "description": "No curved streak is drawn out along the path the stick travels.",
+      "id": "no_streak_is_drawn",
+      "kind": "physical"
+    },
+    {
+      "description": "The glass sheet stays clear where the streak would have been.",
+      "id": "glass_stays_clear",
+      "kind": "visible"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "black rotating turntable",
+      "id": "preserve_black_rotating_turntable"
+    },
+    {
+      "description": "green clamp",
+      "id": "preserve_green_clamp"
+    },
+    {
+      "description": "stick",
+      "id": "preserve_stick"
+    },
+    {
+      "description": "glass sheet",
+      "id": "preserve_glass_sheet"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0131_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A rotating arm drags a stick across a glass sheet, pulling a dollop of red paint out into a long curved streak.",
+  "target_ref": "red paint"
+}

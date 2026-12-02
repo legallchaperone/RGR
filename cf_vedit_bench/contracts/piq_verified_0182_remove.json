@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The remaining red and yellow blocks stay upright instead of collapsing under the added top block.",
+      "id": "remaining_stack_stays_upright",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "red block",
+      "id": "preserve_red_block"
+    },
+    {
+      "description": "yellow block",
+      "id": "preserve_yellow_block"
+    },
+    {
+      "description": "orange-black grabber",
+      "id": "preserve_orange_black_grabber"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0182_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A grabber places a blue block on a yellow block balanced on a red block, causing the unstable stack to collapse.",
+  "target_ref": "blue block"
+}

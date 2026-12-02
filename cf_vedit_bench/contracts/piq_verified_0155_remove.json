@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "No reflected object motion appears in the former mirror area.",
+      "id": "reflected_motion_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "tennis ball",
+      "id": "preserve_tennis_ball"
+    },
+    {
+      "description": "kettlebell",
+      "id": "preserve_kettlebell"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0155_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A tennis ball rolls toward and hits a kettlebell beside a mirror, with both objects reflected in the mirror.",
+  "target_ref": "mirror"
+}

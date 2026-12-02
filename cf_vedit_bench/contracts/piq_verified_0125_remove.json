@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The yellow mug passes through the former brick position without shattering on the brick.",
+      "id": "mug_avoids_brick_impact",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "yellow ceramic mug",
+      "id": "preserve_yellow_ceramic_mug"
+    },
+    {
+      "description": "blue-black grabber",
+      "id": "preserve_blue_black_grabber"
+    },
+    {
+      "description": "white screen",
+      "id": "preserve_white_screen"
+    }
+  ],
+  "sample_id": "piq_verified_0125_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A blue-black grabber releases a yellow ceramic mug above a concrete brick and the mug shatters on impact.",
+  "target_ref": "concrete brick"
+}

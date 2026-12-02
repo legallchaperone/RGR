@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# data root default (env/paths.env) and run outputs
+/data/
+cf_vedit_bench/results/
+cf_vedit_bench/predictions/
+
+# secrets
+.env
+.env.*
+.cfvedit_env
+
+.DS_Store
+*.swp
+.idea/
+.vscode/
+cfvedit_frames_*/

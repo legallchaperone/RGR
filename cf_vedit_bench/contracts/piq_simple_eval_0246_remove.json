@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The liquid remains still with no impact splash or ripple.",
+      "id": "liquid_impact_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "blue mug",
+      "id": "preserve_blue_mug"
+    },
+    {
+      "description": "dark liquid",
+      "id": "preserve_dark_liquid"
+    },
+    {
+      "description": "wooden surface",
+      "id": "preserve_wooden_surface"
+    },
+    {
+      "description": "grabber tool",
+      "id": "preserve_grabber_tool"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0246_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A grabber tool holding a white domino drops the domino into a dark-colored liquid in a blue mug that is on a wooden surface. Static shot with no camera movement.",
+  "target_ref": "white domino"
+}

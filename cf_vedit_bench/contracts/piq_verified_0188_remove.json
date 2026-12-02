@@ -1,0 +1,24 @@
+{
+  "effects": [
+    {
+      "description": "The kettlebell sits directly on the table surface, lower than the height at which the mug held it.",
+      "id": "kettlebell_rests_on_table",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    },
+    {
+      "description": "grey back wall",
+      "id": "preserve_grey_back_wall"
+    }
+  ],
+  "sample_id": "piq_verified_0188_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A black 30 lb kettlebell rests on the rim of a yellow ceramic mug standing on a wooden table.",
+  "target_ref": "yellow mug"
+}

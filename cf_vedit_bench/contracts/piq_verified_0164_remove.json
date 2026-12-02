@@ -1,0 +1,37 @@
+{
+  "effects": [
+    {
+      "description": "The match flames continue burning instead of being extinguished.",
+      "id": "flames_continue_burning",
+      "kind": "physical"
+    },
+    {
+      "description": "The red liquid does not rise above its original level in the bowl.",
+      "id": "liquid_level_stays_low",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "lit matches",
+      "id": "preserve_lit_matches"
+    },
+    {
+      "description": "bowl",
+      "id": "preserve_bowl"
+    },
+    {
+      "description": "red liquid",
+      "id": "preserve_red_liquid"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0164_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A glass jar is lowered over lit matches standing in a bowl of red liquid, extinguishing the flames and drawing liquid into the jar.",
+  "target_ref": "glass jar"
+}

@@ -1,0 +1,37 @@
+{
+  "effects": [
+    {
+      "description": "The falling red liquid lands directly on the bare tray floor instead of striking an object on the way down.",
+      "id": "stream_hits_bare_tray",
+      "kind": "physical"
+    },
+    {
+      "description": "The red pool spreads outward from the impact point without being split or diverted around an obstacle.",
+      "id": "pool_spreads_undiverted",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "red cup",
+      "id": "preserve_red_cup"
+    },
+    {
+      "description": "straw",
+      "id": "preserve_straw"
+    },
+    {
+      "description": "black tray",
+      "id": "preserve_black_tray"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0086_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "Red liquid runs down a straw from a red cup onto a yellow rubber duck standing in a black tray, then spreads across the tray floor.",
+  "target_ref": "yellow rubber duck"
+}

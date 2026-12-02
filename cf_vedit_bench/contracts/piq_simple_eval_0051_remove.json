@@ -1,0 +1,36 @@
+{
+  "effects": [
+    {
+      "description": "The rotating stick passes the former first-domino position without propagating a fall through either domino row.",
+      "id": "domino_chain_not_propagated",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "remaining dominoes",
+      "id": "preserve_remaining_dominoes"
+    },
+    {
+      "description": "rotating stick",
+      "id": "preserve_rotating_stick"
+    },
+    {
+      "description": "rotating platform",
+      "id": "preserve_rotating_platform"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    },
+    {
+      "description": "background",
+      "id": "preserve_background"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0051_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "Two rows of alternating black and white dominoes are set up on a wooden table with a gap between the two rows. A wooden stick attached to a rotating platform rotates clockwise and knocks the first domino in the first row. Static shot with no camera movement.",
+  "target_ref": "first domino struck by the rotating stick"
+}

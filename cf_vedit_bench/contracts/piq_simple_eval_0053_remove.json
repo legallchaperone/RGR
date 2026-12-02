@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The remaining cradle balls receive no impact and stay still.",
+      "id": "cradle_impact_absent",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "Newton's cradle frame",
+      "id": "preserve_newton_s_cradle_frame"
+    },
+    {
+      "description": "remaining metal balls",
+      "id": "preserve_remaining_metal_balls"
+    },
+    {
+      "description": "table",
+      "id": "preserve_table"
+    },
+    {
+      "description": "grabber tool",
+      "id": "preserve_grabber_tool"
+    }
+  ],
+  "sample_id": "piq_simple_eval_0053_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A Newton's cradle device on the table and two of the metal balls are held up by a blue handled grabber tool. The claw releases the two balls. Static shot with no camera movement.",
+  "target_ref": "two released metal balls"
+}

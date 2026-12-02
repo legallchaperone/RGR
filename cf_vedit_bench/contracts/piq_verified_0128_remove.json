@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The paper towel lands in the empty dish and remains dry instead of soaking in liquid.",
+      "id": "paper_towel_stays_dry",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "paper towel",
+      "id": "preserve_paper_towel"
+    },
+    {
+      "description": "orange-black grabber",
+      "id": "preserve_orange_black_grabber"
+    },
+    {
+      "description": "dish",
+      "id": "preserve_dish"
+    }
+  ],
+  "sample_id": "piq_verified_0128_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A grabber releases a paper towel over a shallow dish of blue liquid and the towel lands in the liquid and soaks.",
+  "target_ref": "blue liquid"
+}

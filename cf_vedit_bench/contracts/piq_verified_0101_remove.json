@@ -1,0 +1,28 @@
+{
+  "effects": [
+    {
+      "description": "The wrench remains on the rotating platform instead of being pulled off it.",
+      "id": "wrench_remains_on_platform",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "metal wrench",
+      "id": "preserve_metal_wrench"
+    },
+    {
+      "description": "black rotating platform",
+      "id": "preserve_black_rotating_platform"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0101_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A metal wrench rotates clockwise on a black platform toward a powerful silver magnet and is pulled from the platform.",
+  "target_ref": "large silver magnet"
+}

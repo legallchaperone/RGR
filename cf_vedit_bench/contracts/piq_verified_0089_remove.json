@@ -1,0 +1,32 @@
+{
+  "effects": [
+    {
+      "description": "The red liquid falls onto the black tray and spreads instead of accumulating in a container.",
+      "id": "liquid_spreads_on_tray",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "red-liquid dispenser",
+      "id": "preserve_red_liquid_dispenser"
+    },
+    {
+      "description": "red liquid stream",
+      "id": "preserve_red_liquid_stream"
+    },
+    {
+      "description": "black tray",
+      "id": "preserve_black_tray"
+    },
+    {
+      "description": "woven stand",
+      "id": "preserve_woven_stand"
+    }
+  ],
+  "sample_id": "piq_verified_0089_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A dispenser pours bright red liquid into a clear glass until the liquid overflows onto a black tray.",
+  "target_ref": "clear glass"
+}

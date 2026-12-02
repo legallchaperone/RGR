@@ -1,0 +1,5 @@
+# Run outputs are regenerable and kept separate from the read-only benchmark
+# assets (manifest, contracts, annotations, videos, judges, schemas).
+predictions/
+results/
+__pycache__/

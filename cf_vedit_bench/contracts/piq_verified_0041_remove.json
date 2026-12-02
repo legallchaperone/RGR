@@ -1,0 +1,33 @@
+{
+  "effects": [
+    {
+      "description": "The knife blade travels down to the bare glass board without meeting resistance partway.",
+      "id": "knife_meets_bare_board",
+      "kind": "physical"
+    },
+    {
+      "description": "No two cut halves tip away from each other to either side of the blade.",
+      "id": "no_halves_rock_apart",
+      "kind": "physical"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "knife",
+      "id": "preserve_knife"
+    },
+    {
+      "description": "glass cutting board",
+      "id": "preserve_glass_cutting_board"
+    },
+    {
+      "description": "wooden table",
+      "id": "preserve_wooden_table"
+    }
+  ],
+  "sample_id": "piq_verified_0041_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A knife blade descends through a tangerine on a glass cutting board, splitting it into two halves that rock apart.",
+  "target_ref": "tangerine"
+}

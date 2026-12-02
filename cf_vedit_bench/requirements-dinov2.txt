@@ -1,0 +1,7 @@
+# Dependencies for the simulation-track scorer (evaluate_sim_track.py,
+# kubric_bench/gain.py). The real-track CLI (bench.py) is stdlib-only.
+# ffmpeg must also be on PATH for video decoding.
+numpy
+torch>=2.1
+transformers>=4.40
+Pillow>=10

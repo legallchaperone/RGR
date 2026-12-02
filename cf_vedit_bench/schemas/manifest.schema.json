@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cf_vedit_bench/manifest.schema.json",
+  "title": "CF-VEdit manifest row",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "source_dataset",
+    "scene_group",
+    "source_variant",
+    "source_video",
+    "operation",
+    "instruction",
+    "target_ref",
+    "split",
+    "category",
+    "scene_type",
+    "difficulty",
+    "identifiability",
+    "pair_id",
+    "video_meta",
+    "contract",
+    "annotations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "source_dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scene_group": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "source_variant": {
+      "type": "object",
+      "required": ["take", "view"],
+      "additionalProperties": false,
+      "properties": {
+        "take": {"type": "integer"},
+        "view": {"enum": ["left", "center", "right"]}
+      }
+    },
+    "source_video": {"type": "string"},
+    "operation": {"enum": ["remove"]},
+    "instruction": {"type": "string", "minLength": 1},
+    "target_ref": {"type": "string", "minLength": 1},
+    "split": {"enum": ["train", "val", "test"]},
+    "category": {"type": "string", "minLength": 1},
+    "scene_type": {"type": "string", "minLength": 1},
+    "difficulty": {"enum": ["easy", "medium", "hard"]},
+    "identifiability": {"enum": ["identifiable", "underdetermined"]},
+    "pair_id": {"type": ["string", "null"]},
+    "video_meta": {
+      "type": "object",
+      "required": ["fps", "num_frames", "width", "height"],
+      "additionalProperties": false,
+      "properties": {
+        "fps": {"type": "number"},
+        "num_frames": {"type": "integer"},
+        "width": {"type": "integer"},
+        "height": {"type": "integer"}
+      }
+    },
+    "contract": {"type": "string"},
+    "annotations": {
+      "type": "object",
+      "required": ["target_mask", "affected_mask", "preserve_mask"],
+      "additionalProperties": false,
+      "properties": {
+        "target_mask": {"type": ["string", "null"]},
+        "affected_mask": {"type": ["string", "null"]},
+        "preserve_mask": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

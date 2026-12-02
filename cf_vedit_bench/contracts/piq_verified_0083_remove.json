@@ -1,0 +1,33 @@
+{
+  "effects": [
+    {
+      "description": "The large statue-shaped shadow no longer sweeps across the wall.",
+      "id": "statue_shadow_absent",
+      "kind": "physical"
+    },
+    {
+      "description": "The lit patch of wall stays evenly bright instead of being cut by a moving silhouette.",
+      "id": "lit_wall_stays_even",
+      "kind": "visible"
+    }
+  ],
+  "operation": "remove",
+  "preserve_items": [
+    {
+      "description": "spotlight",
+      "id": "preserve_spotlight"
+    },
+    {
+      "description": "wall",
+      "id": "preserve_wall"
+    },
+    {
+      "description": "rotating platform",
+      "id": "preserve_rotating_platform"
+    }
+  ],
+  "sample_id": "piq_verified_0083_remove",
+  "schema_version": "cf_vedit.contract.v1.0",
+  "source_description": "A white porcelain statue turns under a spotlight, casting a large shadow that sweeps across the wall behind it.",
+  "target_ref": "white statue"
+}
